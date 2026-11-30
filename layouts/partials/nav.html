@@ -39,7 +39,10 @@
     }
     .nav__menu-panel .nav__link { padding: 10px 12px; border-radius: 8px; }
     .nav__menu-panel .nav__link:hover { color: var(--ink); }
-    @media (max-width: 760px) { .nav__menu.nav__mobile-only { order: 4; } }
+    @media (max-width: 760px) {
+      .nav__menu.nav__mobile-only { order: 4; }
+      .foot__mobile .foot__links a:not([href$="index.xml"]) { display: none; }
+    }
   </style>
   <script>
     (function () {
