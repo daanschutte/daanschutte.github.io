@@ -9,7 +9,7 @@ seriesOrder: 2
 seriesGroup: "Governance"   
 ---
 
-_This post builds on [Aviation Safety Culture]({{< relref "/posts/aviation-safety-culture" >}}). If you haven't read that yet I recommend starting there._
+_This post builds on [From Safety Culture to Security Culture]({{< relref "/posts/aviation-safety-culture" >}}). If you haven't read that yet I recommend starting there._
 
 ![Title card reading "Just Culture", next to two bolts joined by lockwire with clockwise arrows](hero@2x.png)
 
